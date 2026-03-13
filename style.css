@@ -1,0 +1,363 @@
+*{
+   padding: 0;
+   margin: 0;
+   box-sizing: border-box;
+ font-family: Arial, Helvetica, sans-serif;
+ direction: rtl;
+ transition: 1s ease-in-out;
+}
+body{
+    background-image: url(image/pho1.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+header{
+    width: 100%;
+    height: 50px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    border: 1px solid rgba(255,255,255, 0.3);
+    background: rgba(255,255,255, 0.1);
+    backdrop-filter: blur(10px);
+    position: fixed;
+    z-index: 2;
+}
+header .logo{
+    width: 30%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+header nav{
+    width: 70%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+header nav ul{
+    width: 70%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    list-style: none;
+}
+header nav ul li a{
+    text-decoration: none;
+    font-size: 18px;
+    color: #000000;
+}
+
+
+.container{
+    width: 80%;
+    padding-top: 12vh;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2vh;
+    border: 1px solid rgba(255,255,255, 0.3);
+    background: rgba(255,255,255, 0.1);
+    backdrop-filter: blur(10px);
+    z-index: 1;
+}
+.container .hero{
+    width: 80%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    line-height: 2;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 20px;
+}
+.container .hero h1 .digital{
+    font-weight: bold;
+    color: rgb(147, 0, 0);
+    padding: 0 5px;
+}
+.container .hero p{
+    font-size: 28px;
+    text-align: center;
+}
+
+
+.container .sections{
+    width: 100%;
+    min-height: 120vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 20vh;
+    gap: 1vh;
+}
+.container .sections .section1,
+.container .sections .section2,
+.container .sections .section3{
+    width: 80%;
+    height: 30%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    background-color: #33333368;
+    border-radius: 25px;
+}
+#f4{
+  margin-left: -20%;
+    padding: 20px 0px;
+    width: 35%;
+    height: 70%;
+    border-radius: 40% 20% 40% 20%;  
+}
+.container .sections .section3 .info{
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    line-height: 2;
+    font-size: 25px;
+    text-align: center;
+}
+.container .sections .section1 .info{
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    line-height: 2;
+    font-size: 25px;
+    text-align: center;
+}
+.container .sections .section2 .info{
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    line-height: 2;
+    font-size: 25px;
+    text-align: center;
+}
+
+
+.about{
+    width: 80%;
+    height: 30%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    background-color: #33333368;
+    border-radius: 25px;
+    margin-bottom: 20vh;
+    padding-bottom: 2vh;
+}
+.text{
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    line-height: 2;
+    font-size: 25px;
+    gap: 15px;
+    text-align: center;
+}
+.datalis{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-evenly;
+    line-height: 2;
+    font-size: 25px;
+    text-align: center;
+    gap: 10px;
+    
+}
+.datalis .data1{
+    width: 30%;
+    height: 15vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #ffffff68;
+    border-radius: 25px;
+    justify-content: center;
+}
+
+
+.social{
+    width: 100%;
+    min-height: 40vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 1px solid rgba(255,255,255, 0.3);
+    background: rgba(255,255,255, 0.1);
+    backdrop-filter: blur(10px);
+    z-index: 1;
+}
+.social .social2{
+    width: 100%;
+    height: 80%;
+    display: flex;
+    background-color: #33333368;
+}
+.social form{
+    width: 50%;
+    height: 80%;
+    display: flex;
+    direction: ltr;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 1vh;
+    direction: rtl;
+
+}
+.social form input{
+    width: 60%;
+    padding: 10px 0px;
+    border-radius: 25px;
+    direction: ltr;
+    padding-left: 10px;
+    margin-bottom: 20px;
+}
+.social form h3{
+   font-size: 24px;
+    margin: 20px 0px;
+}
+#f5{
+    height: 20vh;
+}
+label{
+    margin-bottom: 5px;
+}
+button{
+    margin-bottom: 20px;
+    padding: 10px 20px;
+    border-radius: 15px;
+    
+}
+.social .link{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    align-items: start;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    direction: ltr;
+    padding: 50px 0px 0px 100px ;
+    gap: 50px;
+}
+a{
+    text-decoration: none;
+    font-size: 18px;
+    color: #000000;
+    
+}
+
+
+
+
+@media (max-width:768px){
+
+header{
+flex-direction:column;
+height:auto;
+gap: 10px;
+padding:10px 0;
+}
+
+header .logo{
+width:100%;
+}
+
+header nav{
+width:100%;
+}
+
+header nav ul{
+width:100%;
+gap:10px;
+}
+
+.container{
+width:100%;
+}
+
+.container .hero h1{
+    font-size:24px;
+}
+.container .hero p{
+font-size:20px;
+}
+
+.container .sections .section1,
+.container .sections .section2,
+.container .sections .section3{
+flex-direction:column;
+gap:20px;
+padding:20px;
+}
+
+.container .sections .info{
+width:100%;
+font-size:20px;
+}
+
+#f4{
+width:100%;
+margin-left:0;
+}
+
+.about{
+flex-direction:column;
+padding:20px;
+}
+
+.text{
+width:100%;
+font-size:20px;
+}
+
+.datalis .data1{
+width:45%;
+}
+
+.social .social2{
+flex-direction:column;
+}
+
+.social form{
+width:100%;
+}
+
+.social .link{
+width:100%;
+padding:30px;
+align-items:center;
+}
+
+.social form input{
+width:90%;
+}
+
+}
